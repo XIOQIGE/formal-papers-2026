@@ -50,5 +50,8 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: "README.md#refuted-key-results records that Theorem thm:sincos (main.tex:693-695) fails under the separate-predicate semantics, refuted by sincos_separate_not_omegaLimit, with sincos_separate_reaches_euler_grid as faithfulness witness. The coupled-predicate repair is proved as sincos_coupled_omegaLimit."
+
 review:
   status: "agent-reviewed"
