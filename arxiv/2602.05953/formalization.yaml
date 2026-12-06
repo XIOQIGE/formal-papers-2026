@@ -57,5 +57,8 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: "README.md#refuted-key-results records that Lemma lem:bmcf-lb (main.tex:490-508) is refuted: on its own 3-facility sequence OPT = BMCF = C * Delta, and the universal bound (Delta - 2) * BMCF <= (5 * Delta + 6) * OPT is proved as bmcf_threeFacility_upper_bound. See lem_bmcf_lb_refuted, lem_bmcf_lb_literal_refuted and lem_bmcf_lb_not_omega_delta."
+
 review:
   status: "agent-reviewed"
